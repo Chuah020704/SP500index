@@ -17591,16 +17591,23 @@
       "high": 7266.1298828125,
       "low": 7038.669921875,
       "close": 7046.56982421875
+    },
+    {
+      "date": "2026-12-11",
+      "open": 7035.72998046875,
+      "high": 7124.740234375,
+      "low": 7029.1298828125,
+      "close": 7066.169921875
     }
   ],
   "meta": {
     "currency": "USD",
     "exchangeName": "SNP",
     "marketState": null,
-    "regularMarketPrice": 7046.57,
+    "regularMarketPrice": 7066.17,
     "previousClose": 2259.53,
-    "regularMarketTime": 1796938007000,
+    "regularMarketTime": 1797025192000,
     "timezone": "America/New_York"
   },
-  "generatedAt": 1796991035214
+  "generatedAt": 1797055174844
 }
