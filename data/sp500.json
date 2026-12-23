@@ -2,13 +2,6 @@
   "source": "Yahoo Finance",
   "bars": [
     {
-      "date": "2016-12-23",
-      "open": 2260.25,
-      "high": 2263.7900390625,
-      "low": 2258.840087890625,
-      "close": 2263.7900390625
-    },
-    {
       "date": "2016-12-27",
       "open": 2266.22998046875,
       "high": 2273.820068359375,
@@ -17581,19 +17574,19 @@
     {
       "date": "2026-12-23",
       "open": 7316.93017578125,
-      "high": 7347.93017578125,
+      "high": 7380.31005859375,
       "low": 7301.81982421875,
-      "close": 7329.10009765625
+      "close": 7378.43994140625
     }
   ],
   "meta": {
     "currency": "USD",
     "exchangeName": "SNP",
     "marketState": null,
-    "regularMarketPrice": 7329.1,
+    "regularMarketPrice": 7378.44,
     "previousClose": 2263.79,
-    "regularMarketTime": 1798044419000,
+    "regularMarketTime": 1798061484000,
     "timezone": "America/New_York"
   },
-  "generatedAt": 1798044420934
+  "generatedAt": 1798062254339
 }
