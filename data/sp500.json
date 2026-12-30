@@ -17592,8 +17592,8 @@
     "marketState": null,
     "regularMarketPrice": 7393.4,
     "previousClose": 2249.26,
-    "regularMarketTime": 1798580217000,
+    "regularMarketTime": 1798578000000,
     "timezone": "America/New_York"
   },
-  "generatedAt": 1798595061867
+  "generatedAt": 1798620643760
 }
