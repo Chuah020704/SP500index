@@ -17590,17 +17590,17 @@
       "open": 7314.3701171875,
       "high": 7322.60009765625,
       "low": 7217.919921875,
-      "close": 7238.22998046875
+      "close": 7265.60986328125
     }
   ],
   "meta": {
     "currency": "USD",
     "exchangeName": "SNP",
     "marketState": null,
-    "regularMarketPrice": 7238.23,
+    "regularMarketPrice": 7265.61,
     "previousClose": 2238.83,
-    "regularMarketTime": 1798743282000,
+    "regularMarketTime": 1798752626000,
     "timezone": "America/New_York"
   },
-  "generatedAt": 1798743283319
+  "generatedAt": 1798761424186
 }
